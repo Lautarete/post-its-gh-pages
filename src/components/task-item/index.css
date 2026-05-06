@@ -1,0 +1,45 @@
+:host {
+  box-sizing: border-box;
+}
+.root {
+  max-width: 311px;
+  height: 112px;
+
+  display: grid;
+  grid-template-columns: 13px 1fr 38px;
+  grid-template-rows: 22px 1fr 34px;
+
+  background-color: #fff599;
+}
+.root:hover {
+  border: solid 2px black;
+}
+.completed {
+  text-decoration: line-through;
+}
+.text {
+  grid-column: 2;
+  grid-row: 2;
+}
+.check-button {
+  width: 21px;
+  height: 21px;
+  padding: 0;
+
+  grid-column: 3;
+  grid-row: 2;
+}
+.check-icon {
+  display: none;
+}
+.completed .check-icon {
+  display: inherit;
+}
+.delete-icon {
+  display: none;
+  grid-column: 3;
+  grid-row: 3;
+}
+.root:hover .delete-icon {
+  display: inherit;
+}
